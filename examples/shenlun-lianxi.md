@@ -1,8 +1,10 @@
 # 申论实战练习题集
 
-本文件收录申论各题型实战练习题，配参考答案，用于巩固 `shenlun.md` 和 `shenlun-biaoda.md` 的方法。
+本文件收录申论各题型实战练习题，配参考答案，用于巩固 `../references/shenlun.md` 和 `../references/shenlun-biaoda.md` 的方法。
 
 > 注：以下题目为自编示例，材料为模拟材料，用于展示解题方法。
+
+> 🖼 带图的 2026 真题见 [zhenti-images.md](zhenti-images.md)（目前含资料分析 56 题、图形推理 32 题）；本文件是无图文字自编练习。
 
 ---
 
